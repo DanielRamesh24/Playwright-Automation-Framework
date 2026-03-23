@@ -1,0 +1,9 @@
+2026/03/22-19:19:07.090 29d0 Reusing MANIFEST D:\Automation Projects\Learning Automation\my-profile\Default\IndexedDB\https_orgfarm-7fefac262b-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/22-19:19:07.092 29d0 Recovering log #17
+2026/03/22-19:19:07.095 29d0 Reusing old log D:\Automation Projects\Learning Automation\my-profile\Default\IndexedDB\https_orgfarm-7fefac262b-dev-ed.develop.lightning.force.com_0.indexeddb.leveldb/000017.log 
+2026/03/22-19:19:12.912 5e0 Compacting 1@1 + 1@2 files
+2026/03/22-19:19:12.985 5e0 Generated table #20@1: 901 keys, 1728014 bytes
+2026/03/22-19:19:12.986 5e0 Compacted 1@1 + 1@2 files => 1728014 bytes
+2026/03/22-19:19:12.987 5e0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/22-19:19:12.988 5e0 Delete type=2 #15
+2026/03/22-19:19:12.989 5e0 Delete type=2 #18
